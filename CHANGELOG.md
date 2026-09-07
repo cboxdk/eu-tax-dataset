@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.3.2 — 2026-09-07
+
+Coverage: 27 member states; 528 reduced bands, 39 categories left undecided.
+
+History: 330 dated windows back to 2016-01-01. The oldest window of 27 state(s) is marked `startsBeforeRecords` — its rate was already in force when the source records begin, so that date is a horizon and not the day the rate came in.
+
+No rate changes. Republished for a tooling or format change.
+
 ## v0.3.1 — 2026-08-15
 
 Coverage: 27 member states; 528 reduced bands, 39 categories left undecided.
